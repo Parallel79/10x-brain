@@ -1,0 +1,82 @@
+{
+  "model": "claude-opus-5-5",
+  "mode": "connector",
+  "mcp_servers": [
+    {
+      "name": "claude.ai Claude Docs",
+      "status": "pending",
+      "source": "claudeai"
+    },
+    {
+      "name": "claude.ai GitHub (Direct)",
+      "status": "pending",
+      "source": "claudeai"
+    },
+    {
+      "name": "claude.ai Todoist",
+      "status": "pending",
+      "source": "claudeai"
+    },
+    {
+      "name": "claude.ai Tally",
+      "status": "pending",
+      "source": "claudeai"
+    },
+    {
+      "name": "claude.ai Granola",
+      "status": "pending",
+      "source": "claudeai"
+    },
+    {
+      "name": "claude.ai Trello",
+      "status": "needs-auth",
+      "source": "claudeai"
+    },
+    {
+      "name": "claude.ai Slack",
+      "status": "pending",
+      "source": "claudeai"
+    },
+    {
+      "name": "claude.ai Airtable",
+      "status": "pending",
+      "source": "claudeai"
+    },
+    {
+      "name": "claude.ai Linear",
+      "status": "pending",
+      "source": "claudeai"
+    },
+    {
+      "name": "claude.ai Google Drive",
+      "status": "pending",
+      "source": "claudeai"
+    },
+    {
+      "name": "claude.ai Gmail",
+      "status": "pending",
+      "source": "claudeai"
+    },
+    {
+      "name": "claude.ai Google Calendar",
+      "status": "pending",
+      "source": "claudeai"
+    }
+  ],
+  "turns": 3,
+  "model_seconds": 87,
+  "cost_usd": 2.45,
+  "permission_denials": [
+    {
+      "tool_name": "mcp__claude_ai_GitHub_Direct__list_branches",
+      "tool_use_id": "toolu_017XYB5mn21xCeAJ4yLL3jJZ",
+      "tool_input": {
+        "owner": "10x-test-co",
+        "repo": "brain-finance"
+      }
+    }
+  ],
+  "tool_errors": [
+    "github:list_branches: {\"owner\": \"10x-test-co\", \"repo\": \"brain-finance\"}"
+  ]
+}

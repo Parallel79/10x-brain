@@ -1,0 +1,191 @@
+{
+  "started": "2026-12-02T15:12:37.107Z",
+  "ended": "2026-12-02T16:13:49.783Z",
+  "total_minutes": 61.2,
+  "claude_minutes": 6.8,
+  "person_minutes": 54.5,
+  "turns": [
+    {
+      "turn": 1,
+      "at": "2026-12-02T15:12:37.107Z",
+      "claude_seconds": 5.4,
+      "person_seconds_after": 56.2,
+      "tool_errors": 0
+    },
+    {
+      "turn": 2,
+      "at": "2026-12-02T15:13:38.731Z",
+      "claude_seconds": 1.4,
+      "person_seconds_after": 4.8,
+      "tool_errors": 0
+    },
+    {
+      "turn": 3,
+      "at": "2026-12-02T15:13:44.982Z",
+      "claude_seconds": 1.5,
+      "person_seconds_after": 115.6,
+      "tool_errors": 0
+    },
+    {
+      "turn": 4,
+      "at": "2026-12-02T15:15:42.063Z",
+      "claude_seconds": 2.8,
+      "person_seconds_after": 12.9,
+      "tool_errors": 0
+    },
+    {
+      "turn": 5,
+      "at": "2026-12-02T15:15:57.706Z",
+      "claude_seconds": 5.4,
+      "person_seconds_after": 11.5,
+      "tool_errors": 0
+    },
+    {
+      "turn": 6,
+      "at": "2026-12-02T15:16:14.640Z",
+      "claude_seconds": 1.9,
+      "person_seconds_after": 45.2,
+      "tool_errors": 0
+    },
+    {
+      "turn": 7,
+      "at": "2026-12-02T15:17:01.678Z",
+      "claude_seconds": 2.8,
+      "person_seconds_after": 41.0,
+      "tool_errors": 0
+    },
+    {
+      "turn": 8,
+      "at": "2026-12-02T15:17:45.503Z",
+      "claude_seconds": 4.4,
+      "person_seconds_after": 179.1,
+      "tool_errors": 0
+    },
+    {
+      "turn": 9,
+      "at": "2026-12-02T15:20:49.019Z",
+      "claude_seconds": 4.4,
+      "person_seconds_after": 42.0,
+      "tool_errors": 0
+    },
+    {
+      "turn": 10,
+      "at": "2026-12-02T15:21:35.435Z",
+      "claude_seconds": 5.4,
+      "person_seconds_after": 17.6,
+      "tool_errors": 0
+    },
+    {
+      "turn": 11,
+      "at": "2026-12-02T15:21:58.503Z",
+      "claude_seconds": 13.0,
+      "person_seconds_after": 26.3,
+      "tool_errors": 0
+    },
+    {
+      "turn": 12,
+      "at": "2026-12-02T15:22:37.795Z",
+      "claude_seconds": 4.7,
+      "person_seconds_after": 46.1,
+      "tool_errors": 0
+    },
+    {
+      "turn": 13,
+      "at": "2026-12-02T15:23:28.603Z",
+      "claude_seconds": 24.0,
+      "person_seconds_after": 28.8,
+      "tool_errors": 0
+    },
+    {
+      "turn": 14,
+      "at": "2026-12-02T15:24:21.451Z",
+      "claude_seconds": 1.1,
+      "person_seconds_after": 89.6,
+      "tool_errors": 0
+    },
+    {
+      "turn": 15,
+      "at": "2026-12-02T15:25:52.126Z",
+      "claude_seconds": 2.3,
+      "person_seconds_after": 9.1,
+      "tool_errors": 0
+    },
+    {
+      "turn": 16,
+      "at": "2026-12-02T15:26:03.491Z",
+      "claude_seconds": 3.7,
+      "person_seconds_after": 17.6,
+      "tool_errors": 0
+    },
+    {
+      "turn": 17,
+      "at": "2026-12-02T15:26:24.807Z",
+      "claude_seconds": 11.6,
+      "person_seconds_after": 28.2,
+      "tool_errors": 0
+    },
+    {
+      "turn": 18,
+      "at": "2026-12-02T15:27:04.608Z",
+      "claude_seconds": 5.3,
+      "person_seconds_after": 35.1,
+      "tool_errors": 0
+    },
+    {
+      "turn": 19,
+      "at": "2026-12-02T15:27:44.987Z",
+      "claude_seconds": 19.8,
+      "person_seconds_after": 701.6,
+      "tool_errors": 0
+    },
+    {
+      "turn": 20,
+      "at": "2026-12-02T15:39:46.351Z",
+      "claude_seconds": 1.0,
+      "person_seconds_after": 7.4,
+      "tool_errors": 0
+    },
+    {
+      "turn": 21,
+      "at": "2026-12-02T15:39:54.799Z",
+      "claude_seconds": 120.7,
+      "person_seconds_after": 1699.1,
+      "tool_errors": 0
+    },
+    {
+      "turn": 22,
+      "at": "2026-12-02T16:10:14.613Z",
+      "claude_seconds": 3.8,
+      "person_seconds_after": 4.3,
+      "tool_errors": 0
+    },
+    {
+      "turn": 23,
+      "at": "2026-12-02T16:10:22.660Z",
+      "claude_seconds": 7.2,
+      "person_seconds_after": 25.5,
+      "tool_errors": 0
+    },
+    {
+      "turn": 24,
+      "at": "2026-12-02T16:10:55.314Z",
+      "claude_seconds": 4.3,
+      "person_seconds_after": 7.7,
+      "tool_errors": 0
+    },
+    {
+      "turn": 25,
+      "at": "2026-12-02T16:11:07.273Z",
+      "claude_seconds": 47.2,
+      "person_seconds_after": 14.9,
+      "tool_errors": 0
+    },
+    {
+      "turn": 26,
+      "at": "2026-12-02T16:12:09.304Z",
+      "claude_seconds": 100.5,
+      "person_seconds_after": 0.0,
+      "tool_errors": 0
+    }
+  ]
+}

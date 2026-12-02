@@ -1,0 +1,14 @@
+{
+  "name": "10x-brain",
+  "description": "The 10x Brain plugin by Parallel79.",
+  "owner": {
+    "name": "Parallel79"
+  },
+  "plugins": [
+    {
+      "name": "10x-brain",
+      "source": "./",
+      "description": "Turn a company's knowledge into private GitHub repositories, one per bundle, and keep them true."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "model": "claude-opus-5-5",
+  "mode": "connector",
+  "mcp_servers": [],
+  "turns": 3,
+  "model_seconds": 129,
+  "cost_usd": 2.25,
+  "permission_denials": [],
+  "tool_errors": []
+}

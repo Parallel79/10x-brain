@@ -1,0 +1,10 @@
+{
+  "name": "10x-brain",
+  "version": "0.2.0",
+  "description": "Turn a company's knowledge into private GitHub repositories, one per bundle, and keep them true.",
+  "author": {
+    "name": "Parallel79"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/Parallel79/10x-brain"
+}

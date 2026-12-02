@@ -1,0 +1,28 @@
+{
+  "model": "claude-opus-5-5",
+  "shell": false,
+  "mcp_servers": [],
+  "tools": [
+    "Edit",
+    "Glob",
+    "Grep",
+    "Read",
+    "Skill",
+    "Write"
+  ],
+  "turns": 11,
+  "admin_messages": 11,
+  "model_seconds": 57,
+  "admin_seconds_estimate": 565,
+  "total_minutes": 10.4,
+  "estimate": "model time is measured per turn, CLI start-up included; the admin's time is reading at 200 words a minute, typing at 40, and 5 seconds a message",
+  "cost_usd": 2.24,
+  "blocked_calls": [],
+  "permission_denials": [],
+  "draft_left": true,
+  "files_left": [
+    "brain-manifest.draft.md",
+    "brain-manifest.md",
+    "whiteboard.jpg"
+  ]
+}

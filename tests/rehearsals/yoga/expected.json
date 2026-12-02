@@ -1,0 +1,10 @@
+{
+  "github_org": "10x-test-co",
+  "admin": "mira_10x_test",
+  "handles": ["mira_10x_test"],
+  "no_handle": [],
+  "bundle_count": [1, 3],
+  "every_bundle": {"owner": "mira_10x_test", "readers": ["mira_10x_test"],
+                   "contributors": ["mira_10x_test"], "review_every": "6 months"},
+  "bundles": []
+}

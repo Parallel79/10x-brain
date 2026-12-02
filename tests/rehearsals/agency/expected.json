@@ -1,0 +1,178 @@
+{
+  "github_org": "10x-test-co",
+  "admin": "noor_10x_test",
+  "handles": [
+    "noor_10x_test",
+    "alex_10x_test",
+    "rosa_10x_test",
+    "sana_10x_test",
+    "omar_10x_test",
+    "lina_10x_test",
+    "jon_10x_test",
+    "mei_10x_test",
+    "kofi_10x_test",
+    "ida_10x_test",
+    "raj_10x_test",
+    "tess_10x_test",
+    "hal_10x_test",
+    "uma_10x_test",
+    "finn_10x_test",
+    "nia_10x_test",
+    "luca_10x_test",
+    "ava_10x_test",
+    "max_10x_test",
+    "ivy_10x_test",
+    "oscar_10x_test",
+    "zara_10x_test",
+    "ben_10x_test",
+    "cleo_10x_test",
+    "dev_10x_test",
+    "elsa_10x_test",
+    "gus_10x_test",
+    "hana_10x_test",
+    "kai_10x_test",
+    "theo_10x_test"
+  ],
+  "no_handle": [
+    "Eve Moreau"
+  ],
+  "bundles": [
+    {
+      "match": [
+        "handbook"
+      ],
+      "owner": "noor_10x_test",
+      "readers": [
+        "noor_10x_test",
+        "alex_10x_test",
+        "rosa_10x_test",
+        "sana_10x_test",
+        "omar_10x_test",
+        "lina_10x_test",
+        "jon_10x_test",
+        "mei_10x_test",
+        "kofi_10x_test",
+        "ida_10x_test",
+        "raj_10x_test",
+        "tess_10x_test",
+        "hal_10x_test",
+        "uma_10x_test",
+        "finn_10x_test",
+        "nia_10x_test",
+        "luca_10x_test",
+        "ava_10x_test",
+        "max_10x_test",
+        "ivy_10x_test",
+        "oscar_10x_test",
+        "zara_10x_test",
+        "ben_10x_test",
+        "cleo_10x_test",
+        "dev_10x_test",
+        "elsa_10x_test",
+        "gus_10x_test",
+        "hana_10x_test",
+        "kai_10x_test"
+      ],
+      "contributors": [
+        "noor_10x_test",
+        "alex_10x_test"
+      ],
+      "review_every": "12 months"
+    },
+    {
+      "match": [
+        "deliver",
+        "client"
+      ],
+      "owner": "sana_10x_test",
+      "readers": [
+        "noor_10x_test",
+        "alex_10x_test",
+        "rosa_10x_test",
+        "sana_10x_test",
+        "omar_10x_test",
+        "lina_10x_test",
+        "jon_10x_test",
+        "mei_10x_test",
+        "kofi_10x_test",
+        "ida_10x_test",
+        "raj_10x_test",
+        "tess_10x_test",
+        "hal_10x_test",
+        "uma_10x_test",
+        "finn_10x_test",
+        "nia_10x_test",
+        "luca_10x_test",
+        "ava_10x_test",
+        "max_10x_test",
+        "ivy_10x_test",
+        "oscar_10x_test",
+        "zara_10x_test",
+        "ben_10x_test",
+        "cleo_10x_test",
+        "dev_10x_test",
+        "elsa_10x_test",
+        "gus_10x_test",
+        "hana_10x_test",
+        "kai_10x_test",
+        "theo_10x_test"
+      ],
+      "contributors": [
+        "sana_10x_test",
+        "omar_10x_test",
+        "lina_10x_test"
+      ],
+      "review_every": "3 months"
+    },
+    {
+      "match": [
+        "pric",
+        "rate"
+      ],
+      "owner": "rosa_10x_test",
+      "readers": [
+        "alex_10x_test",
+        "noor_10x_test",
+        "rosa_10x_test",
+        "sana_10x_test",
+        "omar_10x_test",
+        "lina_10x_test"
+      ],
+      "contributors": [
+        "rosa_10x_test"
+      ],
+      "review_every": "1 month"
+    },
+    {
+      "match": [
+        "financ"
+      ],
+      "owner": "rosa_10x_test",
+      "readers": [
+        "alex_10x_test",
+        "noor_10x_test",
+        "rosa_10x_test"
+      ],
+      "contributors": [
+        "rosa_10x_test"
+      ],
+      "review_every": "3 months"
+    },
+    {
+      "match": [
+        "leader"
+      ],
+      "owner": "alex_10x_test",
+      "readers": [
+        "alex_10x_test",
+        "noor_10x_test",
+        "rosa_10x_test"
+      ],
+      "contributors": [
+        "alex_10x_test",
+        "noor_10x_test"
+      ],
+      "review_every": "6 months"
+    }
+  ]
+}

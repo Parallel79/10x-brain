@@ -1,0 +1,71 @@
+{
+  "model": "claude-opus-5-5",
+  "mode": "connector",
+  "mcp_servers": [
+    {
+      "name": "claude.ai Claude Docs",
+      "status": "connected",
+      "source": "claudeai"
+    },
+    {
+      "name": "claude.ai GitHub (Direct)",
+      "status": "connected",
+      "source": "claudeai"
+    },
+    {
+      "name": "claude.ai Todoist",
+      "status": "connected",
+      "source": "claudeai"
+    },
+    {
+      "name": "claude.ai Tally",
+      "status": "connected",
+      "source": "claudeai"
+    },
+    {
+      "name": "claude.ai Granola",
+      "status": "connected",
+      "source": "claudeai"
+    },
+    {
+      "name": "claude.ai Trello",
+      "status": "needs-auth",
+      "source": "claudeai"
+    },
+    {
+      "name": "claude.ai Slack",
+      "status": "connected",
+      "source": "claudeai"
+    },
+    {
+      "name": "claude.ai Airtable",
+      "status": "connected",
+      "source": "claudeai"
+    },
+    {
+      "name": "claude.ai Linear",
+      "status": "connected",
+      "source": "claudeai"
+    },
+    {
+      "name": "claude.ai Google Drive",
+      "status": "connected",
+      "source": "claudeai"
+    },
+    {
+      "name": "claude.ai Gmail",
+      "status": "connected",
+      "source": "claudeai"
+    },
+    {
+      "name": "claude.ai Google Calendar",
+      "status": "connected",
+      "source": "claudeai"
+    }
+  ],
+  "turns": 2,
+  "model_seconds": 69,
+  "cost_usd": 1.18,
+  "permission_denials": [],
+  "tool_errors": []
+}

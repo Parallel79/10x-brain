@@ -1,0 +1,67 @@
+# Installed by 10x-brain. No model calls.
+name: brain
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  brain-check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      # The checker comes from main, so a change can't edit its own check.
+      - name: Get the checker
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          mkdir "$RUNNER_TEMP/brain"
+          for name in brain_check.py requirements.txt; do
+            git show "$BASE:.github/brain/$name" > "$RUNNER_TEMP/brain/$name"
+          done
+          python -m pip install --quiet --require-hashes --only-binary :all: -r "$RUNNER_TEMP/brain/requirements.txt"
+      - name: Check
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: python "$RUNNER_TEMP/brain/brain_check.py" --base "$BASE"
+
+  brain-index:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    # A waiting run can still be dropped by a newer one. The newer one rebuilds everything.
+    concurrency:
+      group: brain-index
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Install PyYAML
+        run: |
+          python -m pip install --quiet --require-hashes --only-binary :all: -r .github/brain/requirements.txt
+      - name: Rebuild and push
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: python .github/brain/brain_index.py --push

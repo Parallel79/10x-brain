@@ -1,0 +1,24 @@
+{
+  "clock": "from the admin's first /intake message to the first /sync pull request merged",
+  "started": "2026-12-02T15:12:37Z",
+  "first_change_merged": "2026-12-02T15:44:30Z",
+  "first_index_commit": "2026-12-02T15:44:42Z",
+  "minutes": 31.9,
+  "target_minutes": 60,
+  "phases": [
+    {"what": "/intake, first pass (12 turns; manifest saved)", "from": "15:12:37", "to": "15:22:42", "minutes": 10.1},
+    {"what": "/setup, first plan; the admin stopped it to fix the manifest", "from": "15:23:28", "to": "15:25:54", "minutes": 2.4},
+    {"what": "/intake, fix: Robin off Prices and terms and Workshop manual", "from": "15:26:03", "to": "15:27:10", "minutes": 1.1},
+    {"what": "/setup, second plan, until the admin's two yeses", "from": "15:27:45", "to": "15:39:54", "minutes": 12.2},
+    {"what": "/setup apply and its check plan", "from": "15:39:54", "to": "15:41:55", "minutes": 2.0},
+    {"what": "admin adds the bundles to the connector app; first /sync (run s1)", "from": "15:41:55", "to": "15:44:30", "minutes": 2.6}
+  ],
+  "notes": [
+    "Times are UTC, from the session file (tests/s7/runs/admin) and GitHub's mergedAt.",
+    "Claude's own time in the admin session up to the apply: 4.0 minutes. The rest was the admin reading, typing and deciding.",
+    "About 5 minutes of the first /intake went on the admin asking the test operator two questions (where knowledge lives; whether review exists).",
+    "11.7 minutes passed between the second plan and the admin's first yes.",
+    "The contributor in s1 was played by Claude Code, so a real person's paste and reading time isn't in the 2.6 minutes.",
+    "Not counted: installing PyYAML, which this Mac's python3 lacked (the session ran with the repo's .venv first on PATH)."
+  ]
+}
