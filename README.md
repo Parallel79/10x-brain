@@ -1,3 +1,21 @@
+> ## This plugin is replaced by 10xVault
+>
+> 10x Brain is no longer updated. **10xVault** keeps the same idea (sources kept as they arrived, readable pages built from them, health checks, undo) as a vault on your own computer.
+>
+> To bring a bundle across:
+> 1. Clone the bundle's repository to your computer.
+> 2. Install 10xVault:
+>    ```
+>    /plugin marketplace add Parallel79/10x-vault
+>    /plugin install 10x-vault@parallel79
+>    ```
+>    If you also use AI Chief of Staff, you already have the `parallel79` marketplace: run `/plugin marketplace update parallel79` instead of the `add` line.
+> 3. Open the cloned folder in Claude and run `/health-check`. It shows what will change and asks first. The bundle on GitHub isn't touched.
+>
+> Then uninstall 10x Brain (`/plugin uninstall 10x-brain@10x-brain`) so the commands don't clash. This repository will be archived.
+
+---
+
 # 10x Brain
 
 Your company's knowledge, kept true, in one place your team can ask.

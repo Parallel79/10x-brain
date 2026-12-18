@@ -1,6 +1,6 @@
 [project]
 name = "10x-brain"
-version = "0.2.0"
+version = "0.2.1"
 description = "A company Brain as plain markdown in GitHub, run by Claude."
 requires-python = ">=3.10"
 dependencies = ["pyyaml>=6.0"]

@@ -8,7 +8,7 @@
     {
       "name": "10x-brain",
       "source": "./",
-      "description": "Turn a company's knowledge into private GitHub repositories, one per bundle, and keep them true."
+      "description": "Deprecated: replaced by 10xVault. Clone your bundle, install 10x-vault@parallel79 and run /health-check in it to import it."
     }
   ]
 }
